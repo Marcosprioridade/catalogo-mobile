@@ -1,50 +1,78 @@
-# Welcome to your Expo app 👋
+# 📱 Catálogo Mobile - Trabalho Prático
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Projeto desenvolvido em **React Native (Expo)** como parte da disciplina de Desenvolvimento Mobile.  
+Este app simula um catálogo de produtos com login, listagem por categorias e detalhes de cada item.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Funcionalidades
 
+- Tela de **Login** com validação e armazenamento temporário de dados (Redux Toolkit).
+- Tela de **Produtos** separada por abas:
+  - **MASCULINO**
+  - **FEMININO**
+- Tela de **Detalhes** com:
+  - Nome
+  - Imagem
+  - Descrição
+  - Preço com desconto e preço original riscado
+- **Logout funcional** que limpa o estado global.
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+- [React Native](https://reactnative.dev/) com [Expo](https://expo.dev/)
+- [Axios](https://axios-http.com/) para consumo de API
+- [Redux Toolkit](https://redux-toolkit.js.org/) para gerenciamento de estado global
+- [React Navigation](https://reactnavigation.org/) com Expo Router
+
+---
+
+## 📂 Estrutura do projeto
+src/ └── store/        
+# Redux Toolkit (userSlice, store) 
+└── services/    
+ # Configuração do Axios app/ 
+ ├── _layout.tsx   
+ # Layout principal com Provider 
+ ├── login.tsx     
+ # Tela de login 
+ ├── produtos.tsx  
+ # Listagem com abas 
+ └── detalhes/    
+  # Tela de detalhes
+
+
+---
+
+## ▶️ Como executar
+
+1. Clone o repositório:
    ```bash
+   git clone https://github.com/seuusuario/catalogo-mobile.git
+
+
+
+2. instale as dependências:
+   
    npm install
-   ```
 
-2. Start the app
+3. execute o projeto
 
-   ```bash
    npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+3. Prints
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+# Prints Telas
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+[tela login](assets/images/tela-login.png)
+[tela Produtos](assets/images/Tela_Produtos.png)
+[tela /masculino/sapato](assets/images/Produtos_masculino_sapato.png)
+[tela Camisas_masculino](assets/images/Produtos_Masculino_camisas.png)
+[Tela relogio/Masculino](assets/images/Produto_Masculino_s.png)
+[tela relogio_fem](assets/images/Prod_Fem_vestido.png)
+[tela vestido_fem](assets/images/Prod_Fem_vestido.png)
+[tela joia_fem](assets/images/Prod_Fem_Jóias.png)
+[tela bolsa_Fem](assets/images/Prod_Fem_bolsas.png)
